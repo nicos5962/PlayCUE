@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+
+<extension>
+    <name>PLUGIN_PLAYCUE</name>
+    <module>Plugins::PlayCUE::Plugin</module>
+    <version>1.2.0</version>
+    <description>PLUGIN_PLAYCUE_DESC</description>
+    <icon>plugins/PlayCUE/html/images/icon.svg</icon>
+    <creator>nicos</creator>
+    <defaultState>enabled</defaultState>
+    <importmodule>Plugins::PlayCUE::Importer</importmodule>
+    <type>2</type>
+    <targetApplication>
+        <id>SlimServer</id>
+        <minVersion>9.0</minVersion>
+        <maxVersion>*</maxVersion>
+    </targetApplication>
+</extension>

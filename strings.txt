@@ -1,0 +1,7 @@
+# String file for PlayCUE plugin
+
+PLUGIN_PLAYCUE
+	EN	Play CUE
+
+PLUGIN_PLAYCUE_DESC
+	EN	Makes external cue sheets win over the embedded tags and embedded cue sheets of the files they reference: removes the albums, artists, genres and years that only come from those hidden files
